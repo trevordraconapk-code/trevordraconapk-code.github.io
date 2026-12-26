@@ -110,6 +110,16 @@ document.addEventListener("DOMContentLoaded", () => {
         "<strong>Dados Coletados:</strong> Apenas dados anônimos de jogabilidade (Analytics) para balanceamento do jogo e correção de bugs.",
 
       // MiniMentes
+      mm_beta_info: "Teste aberto a novos participantes: cadastre-se e baixe em dois passos.",
+      mt_title: "Teste o MiniMentes",
+      mt_intro: "São dois passos. Use nos dois a mesma conta Google da Play Store do aparelho.",
+      mt_s1_title: "1. Cadastre-se",
+      mt_s1_text: "Abra o grupo de testadores, toque em \"Participar do grupo\" e volte para esta página.",
+      mt_s1_btn: "Entrar no grupo de testadores",
+      mt_s2_title: "2. Baixe no Google Play",
+      mt_s2_text: "Aceite participar do teste e toque no link de download que aparece na página.",
+      mt_s2_btn: "Abrir no Google Play",
+      mt_help: "Apareceu \"app não disponível\"? Confira se a conta é a mesma do passo 1 e tente de novo mais tarde.",
       tag_edu: "Educativo",
       mm_desc:
         "Aprenda formas, cores e letras brincando! Quebra-cabeças 3D com narração em Português, Inglês e Espanhol.",
@@ -192,6 +202,16 @@ document.addEventListener("DOMContentLoaded", () => {
         "<strong>Collected Data:</strong> Only anonymous gameplay data (Analytics) for game balancing and bug fixing.",
 
       // MiniMentes
+      mm_beta_info: "Open to new testers: sign up and download in two steps.",
+      mt_title: "Test MiniMentes",
+      mt_intro: "There are two steps. In both, use the Google account signed in to the Play Store on the device.",
+      mt_s1_title: "1. Sign up",
+      mt_s1_text: "Open the testers group, tap \"Join group\", then come back to this page.",
+      mt_s1_btn: "Join the testers group",
+      mt_s2_title: "2. Download on Google Play",
+      mt_s2_text: "Accept the invitation to test, then tap the download link shown on the page.",
+      mt_s2_btn: "Open Google Play",
+      mt_help: "Seeing \"app not available\"? Check that you used the same account as in step 1 and try again later.",
       tag_edu: "Educational",
       mm_desc:
         "Learn shapes, colors, and letters in a fun way! 3D puzzles with voiceovers in Portuguese, English, and Spanish.",
