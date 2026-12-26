@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teste o MiniMentes | Trevor Dracon Apks</title>
+    <meta name="description" content="Participe do teste do MiniMentes, jogo educativo infantil para Android." />
+    <link rel="icon" type="image/png" href="minimentes_icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .teste { width: 100%; max-width: 560px; margin: 1rem auto 4rem; padding: 0 1.25rem; }
+      .teste-topo { text-align: center; margin-bottom: 1.5rem; }
+      .teste-topo img { width: 88px; height: 88px; border-radius: 20px; }
+      .teste-topo h1 { font-size: 2rem; margin: 1rem 0 0.5rem; }
+      .teste-topo p, .passo p, .ajuda { color: #cbd5e1; line-height: 1.6; }
+      .passo { background: var(--glass); border: 1px solid var(--border); border-radius: 20px; padding: 1.5rem; margin-bottom: 1rem; }
+      .passo h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+      .passo a { display: block; margin-top: 1rem; padding: 1rem; border-radius: 12px; text-align: center; text-decoration: none; font-weight: 600; color: #fff; background: #2563eb; }
+      .passo a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+      .ajuda { font-size: 0.95rem; margin-top: 1.5rem; }
+    </style>
+  </head>
+  <body>
+    <div class="bg-animation"></div>
+    <nav>
+      <div class="logo">Trevor Dracon</div>
+      <div class="nav-links">
+        <a href="index.html#apps" data-lang="nav_apps">Apps</a>
+        <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+          <span class="lang-icon">🇺🇸</span> <span class="lang-text">EN</span>
+        </button>
+      </div>
+    </nav>
+
+    <main class="teste">
+      <div class="teste-topo">
+        <img src="minimentes_icon.png" alt="MiniMentes" />
+        <h1 data-lang="mt_title">Teste o MiniMentes</h1>
+        <p data-lang="mt_intro">São dois passos. Use nos dois a mesma conta Google da Play Store do aparelho.</p>
+      </div>
+      <section class="passo">
+        <h2 data-lang="mt_s1_title">1. Cadastre-se</h2>
+        <p data-lang="mt_s1_text">Abra o grupo de testadores, toque em "Participar do grupo" e volte para esta página.</p>
+        <a href="https://groups.google.com/g/tester-app-trevor-dracon" target="_blank" rel="noopener" data-lang="mt_s1_btn">Entrar no grupo de testadores</a>
+      </section>
+      <section class="passo">
+        <h2 data-lang="mt_s2_title">2. Baixe no Google Play</h2>
+        <p data-lang="mt_s2_text">Aceite participar do teste e toque no link de download que aparece na página.</p>
+        <a href="https://play.google.com/apps/testing/com.minimentes.app" target="_blank" rel="noopener" data-lang="mt_s2_btn">Abrir no Google Play</a>
+      </section>
+      <p class="ajuda" data-lang="mt_help">Apareceu "app não disponível"? Confira se a conta é a mesma do passo 1 e tente de novo mais tarde.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
